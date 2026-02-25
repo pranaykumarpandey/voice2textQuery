@@ -1,0 +1,16 @@
+{
+  "name": "voice-to-query-assistant",
+  "version": "1.0.0",
+  "description": "College Information Voice Assistant - Convert voice to text to query to voice",
+  "main": "index.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build needed for prototype'"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1"
+  }
+}

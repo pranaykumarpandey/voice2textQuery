@@ -1,0 +1,233 @@
+{
+  "college": {
+    "name": "Tech Valley University",
+    "location": "Silicon Valley, California",
+    "phone": "+1-800-TECH-UNI",
+    "email": "admissions@techvalley.edu",
+    "website": "www.techvalley.edu",
+    "established": "1985",
+    "accreditation": "WASC, ABET accredited",
+    "total_students": "12,500",
+    "faculty_count": "850"
+  },
+  "courses": [
+    {
+      "id": "CS101",
+      "name": "Computer Science",
+      "level": "Bachelor's",
+      "duration": "4 years",
+      "fee": "$45000 per year",
+      "total_fee": "$180000",
+      "description": "Bachelor's degree in Computer Science with focus on software development, AI, and web technologies",
+      "specializations": ["Software Engineering", "Artificial Intelligence", "Web Development", "Cybersecurity"],
+      "placement_rate": "94%",
+      "avg_salary": "$85000"
+    },
+    {
+      "id": "ENG101",
+      "name": "Engineering",
+      "level": "Bachelor's",
+      "duration": "4 years",
+      "fee": "$48000 per year",
+      "total_fee": "$192000",
+      "description": "Bachelor's degree in Engineering with specializations in mechanical, electrical, and civil engineering",
+      "specializations": ["Mechanical Engineering", "Electrical Engineering", "Civil Engineering", "Aerospace Engineering"],
+      "placement_rate": "92%",
+      "avg_salary": "$80000"
+    },
+    {
+      "id": "BUS101",
+      "name": "Business Administration",
+      "level": "Bachelor's",
+      "duration": "4 years",
+      "fee": "$40000 per year",
+      "total_fee": "$160000",
+      "description": "Bachelor's degree in Business Administration with focus on management, finance, and entrepreneurship",
+      "specializations": ["Finance", "Marketing", "Management", "Entrepreneurship"],
+      "placement_rate": "88%",
+      "avg_salary": "$72000"
+    },
+    {
+      "id": "DATA101",
+      "name": "Data Science",
+      "level": "Master's",
+      "duration": "2 years",
+      "fee": "$35000 per year",
+      "total_fee": "$70000",
+      "description": "Master's degree in Data Science and Machine Learning with industry applications",
+      "specializations": ["Machine Learning", "Big Data Analytics", "Deep Learning", "Business Intelligence"],
+      "placement_rate": "96%",
+      "avg_salary": "$110000"
+    },
+    {
+      "id": "MBA101",
+      "name": "MBA - Master of Business Administration",
+      "level": "Master's",
+      "duration": "2 years",
+      "fee": "$50000 per year",
+      "total_fee": "$100000",
+      "description": "Executive MBA program with focus on global business and leadership",
+      "specializations": ["Finance", "Strategy", "Entrepreneurship", "International Business"],
+      "placement_rate": "98%",
+      "avg_salary": "$125000"
+    },
+    {
+      "id": "AI101",
+      "name": "Artificial Intelligence & Machine Learning",
+      "level": "Bachelor's",
+      "duration": "4 years",
+      "fee": "$46000 per year",
+      "total_fee": "$184000",
+      "description": "Specialized degree in AI and ML with practical projects and industry partnerships",
+      "specializations": ["Deep Learning", "NLP", "Computer Vision", "Robotics"],
+      "placement_rate": "97%",
+      "avg_salary": "$95000"
+    },
+    {
+      "id": "DESIGN101",
+      "name": "Graphic Design & Digital Media",
+      "level": "Bachelor's",
+      "duration": "4 years",
+      "fee": "$38000 per year",
+      "total_fee": "$152000",
+      "description": "Creative degree in graphic design, UI/UX, and digital media production",
+      "specializations": ["UI/UX Design", "Animation", "Video Production", "Brand Design"],
+      "placement_rate": "85%",
+      "avg_salary": "$65000"
+    },
+    {
+      "id": "LAW101",
+      "name": "Law",
+      "level": "Bachelor's",
+      "duration": "3 years",
+      "fee": "$42000 per year",
+      "total_fee": "$126000",
+      "description": "Bachelor of Laws program with focus on corporate law, intellectual property, and technology law",
+      "specializations": ["Corporate Law", "Intellectual Property", "Technology Law", "Constitutional Law"],
+      "placement_rate": "90%",
+      "avg_salary": "$82000"
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Central Library",
+      "description": "State-of-the-art library with 500,000+ books, digital resources, study areas, and collaborative spaces",
+      "hours": "8 AM - 10 PM (Weekdays), 9 AM - 8 PM (Weekends)",
+      "features": ["WiFi", "Computer terminals", "Group study rooms", "Silent zones", "24-hour study booths"]
+    },
+    {
+      "name": "Computer Labs",
+      "description": "Advanced computer labs with latest workstations, software, and high-speed internet",
+      "hours": "24/7 access for registered students",
+      "features": ["High-end GPUs", "AI/ML software", "Design tools", "Multiple OS", "Tech support"]
+    },
+    {
+      "name": "Innovation Hub",
+      "description": "Startup incubation center with mentorship, funding, and office space for student ventures",
+      "hours": "9 AM - 9 PM",
+      "features": ["Co-working space", "Mentorship program", "Seed funding", "Networking events"]
+    },
+    {
+      "name": "Sports Complex",
+      "description": "Olympic-size swimming pool, basketball courts, tennis courts, gym, and football field",
+      "hours": "6 AM - 10 PM",
+      "features": ["Olympic pool", "Basketball courts", "Gym equipment", "Yoga studio", "Football field", "Tennis courts"]
+    },
+    {
+      "name": "Student Hostel",
+      "description": "Comfortable on-campus accommodation with modern amenities and 24/7 security",
+      "fee": "$5000 per semester",
+      "features": ["WiFi", "Gym access", "Common areas", "Laundry", "24/7 security", "Mess facility"]
+    },
+    {
+      "name": "Main Cafeteria",
+      "description": "Multi-cuisine cafeteria serving breakfast, lunch, and dinner with vegetarian options",
+      "hours": "7 AM - 8 PM",
+      "features": ["Indian cuisine", "Continental food", "Asian specialties", "Vegetarian options", "Healthy meals"]
+    },
+    {
+      "name": "Career Center",
+      "description": "Dedicated placement assistance with corporate partnerships and career counseling",
+      "hours": "9 AM - 5 PM",
+      "features": ["Resume building", "Interview coaching", "Job portal", "Internship programs", "Alumni network"]
+    },
+    {
+      "name": "Medical Center",
+      "description": "On-campus medical facility with doctors, emergency care, and counseling services",
+      "hours": "24/7",
+      "features": ["First aid", "Counseling", "Medical checkups", "Emergency services", "Pharmacy"]
+    },
+    {
+      "name": "Auditorium & Event Hall",
+      "description": "Large auditorium with state-of-the-art sound and projection for events, seminars, and concerts",
+      "capacity": "2000 seats",
+      "features": ["Surround sound", "4K projection", "Green room", "Professional lighting"]
+    },
+    {
+      "name": "Research Laboratory",
+      "description": "Advanced research facilities for AI, ML, robotics, and software engineering projects",
+      "hours": "9 AM - 9 PM",
+      "features": ["AI servers", "GPU clusters", "Robotics equipment", "Testing facilities"]
+    }
+  ],
+  "admissions": {
+    "application_deadline": "July 31, 2024",
+    "intake_sessions": ["January", "July"],
+    "required_documents": [
+      "High school transcript or equivalent",
+      "SAT/ACT scores (or equivalent)",
+      "Personal statement (300-500 words)",
+      "Letters of recommendation (2-3)",
+      "Proof of English proficiency (for international students)",
+      "Valid passport and visa documents"
+    ],
+    "processing_time": "2-3 weeks",
+    "application_fee": "$50 (non-refundable)",
+    "eligibility": {
+      "undergraduate": "12th pass or equivalent with minimum 50% marks",
+      "postgraduate": "Bachelor's degree with minimum 55% marks"
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Merit Scholarship",
+      "amount": "Up to 50% tuition fee",
+      "criteria": "Based on academic performance and entrance exam scores"
+    },
+    {
+      "name": "Need-Based Scholarship",
+      "amount": "Up to 100% tuition fee",
+      "criteria": "Based on family income and financial need"
+    },
+    {
+      "name": "Excellence Scholarship",
+      "amount": "$5000 - $15000 per year",
+      "criteria": "For exceptionally talented students in academics, sports, or arts"
+    },
+    {
+      "name": "Women Empowerment Scholarship",
+      "amount": "25% tuition fee",
+      "criteria": "For female students from economically weaker sections"
+    }
+  ],
+  "campus_life": {
+    "clubs_and_societies": "100+ student clubs including coding, robotics, entrepreneurship, sports, and cultural clubs",
+    "events": [
+      "Annual Tech Fest - Technology and innovation showcase",
+      "Sports Day - Inter-class competitions",
+      "Cultural Week - Dance, drama, music performances",
+      "Entrepreneurship Summit - Startup pitches and investor meet",
+      "Coding Marathon - 24-hour hackathon",
+      "Career Fair - Top recruiters visit campus"
+    ],
+    "internship_partners": "Google, Microsoft, Amazon, Infosys, TCS, Wipro, and 200+ other companies"
+  },
+  "contact_details": {
+    "admission_office": "+1-800-TECH-UNI",
+    "student_support": "+1-800-TECH-HELP",
+    "main_office": "+1-408-555-0100",
+    "email": "admissions@techvalley.edu",
+    "alumni_relations": "alumni@techvalley.edu",
+    "address": "123 Innovation Drive, Silicon Valley, CA 95110, USA"
+  }
+}

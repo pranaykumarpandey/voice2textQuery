@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎓 College Information Voice Assistant</h1>
+            <p>Tech Valley University</p>
+        </div>
+
+        <div class="card main-card">
+            <div class="status-indicator">
+                <span id="status" class="status-text">Ready to listen</span>
+                <span id="status-dot" class="status-dot"></span>
+            </div>
+
+            <!-- Voice Input Section -->
+            <div class="section">
+                <h2>🎤 Voice Input</h2>
+                <button id="recordBtn" class="btn btn-primary">
+                    <span class="btn-icon">🎤</span>
+                    <span id="recordBtnText">Click to Speak</span>
+                </button>
+                <div id="recordingIndicator" class="recording-indicator" style="display: none;">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <!-- Transcript Display -->
+            <div id="transcriptSection" class="section" style="display: none;">
+                <h2>📝 Your Question</h2>
+                <div class="result-box">
+                    <p id="transcriptText"></p>
+                </div>
+            </div>
+
+            <!-- Query Intent Display -->
+            <div id="intentSection" class="section" style="display: none;">
+                <h2>🔍 Query Analysis</h2>
+                <div class="result-box">
+                    <p><strong>Type:</strong> <span id="intentType"></span></p>
+                    <p><strong>About:</strong> <span id="searchTerm"></span></p>
+                </div>
+            </div>
+
+            <!-- Database Results -->
+            <div id="resultsSection" class="section" style="display: none;">
+                <h2>💾 Database Results</h2>
+                <div class="result-box" id="resultsBox"></div>
+            </div>
+
+            <!-- Verified Response -->
+            <div id="responseSection" class="section" style="display: none;">
+                <h2>✅ Final Answer</h2>
+                <div class="result-box">
+                    <p id="responseText"></p>
+                </div>
+                <button id="playAudioBtn" class="btn btn-secondary">
+                    <span class="btn-icon">🔊</span>
+                    <span>Play Answer</span>
+                </button>
+            </div>
+
+            <!-- Error Display -->
+            <div id="errorSection" class="section" style="display: none;">
+                <h2>⚠️ Error</h2>
+                <div class="error-box">
+                    <p id="errorText"></p>
+                </div>
+                <button id="retryBtn" class="btn btn-primary">Try Again</button>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loadingSection" class="section" style="display: none;">
+                <h2>Processing...</h2>
+                <div class="spinner"></div>
+                <p id="loadingText">Analyzing your question...</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-label">Created by</p>
+                    <p class="footer-name">Pranay Pandey</p>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-section">
+                    <p class="footer-label">Powered by</p>
+                    <p class="footer-company">Brainium Information Technologies Pvt Ltd</p>
+                </div>
+            </div>
+            <p class="footer-year">&copy; 2026 All Rights Reserved | College Voice Assistant</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
